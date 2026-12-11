@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# originals, QA and audit output (not deployed)
+/assets-original/
+/qa/
+/qa-*/
+/audit/screens/
+*.log
+/fonts-src/
+/audit/
+/versions/

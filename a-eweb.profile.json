@@ -1,0 +1,75 @@
+{
+  "site": "360moveuluwatu",
+  "originalUrl": "https://360moveuluwatu.com/",
+  "originalDomain": "360moveuluwatu.com",
+  "siteType": "single-page",
+  "industry": "gym-fitness",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Lexend",
+    "allowed": [
+      "Lexend"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#0e0d0c",
+      "#dbd2c9"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#44 Swiss Neo-Minimalism (dark, hairline tiles)",
+    "supporting": [
+      "#11 Dark Luxury (ink and sand only)"
+    ],
+    "layout": [
+      "#65 Immersive Full-Screen",
+      "#66 One-Page Scrolling"
+    ],
+    "interaction": [
+      "#18 Cinematic Scrollytelling (no pinning)",
+      "#76 WebGL / Shader (bending photo planes, desktop only, still fallback)",
+      "#59 Kinetic Typography (scroll-lit statements, mask-rise headings)"
+    ]
+  },
+  "notes": [
+    "Original site is compromised with injected casino spam: none of it is carried over.",
+    "Booking/checkout on the original site is replaced by WhatsApp (+62 821 4481 6669) so nothing links back to the original domain.",
+    "User rule: gaps between blocks <= 5px (4px tile gutters).",
+    "No play/pause buttons and no numbers on slideshows or moving images.",
+    "v2 (Dec 2026): redesign inspired by inspiring.nk.studio, layout and interaction only; Lexend and the brand ink/sand kept. v1 mosaic source archived in versions/v1-mosaic-source.zip.",
+    "User rule: if content is large, make it crisp.",
+    "v3 (Dec 2026): motion inspired by orchestrated.nl (lit signet + dust hero, Lenis smooth scroll, WebGL photo planes that bend with scroll speed, scroll-lit statements, giant email footer). Its preloader, cursor light and sound toggle were left out (profile rules). Lexend and ink/sand kept. v2 source archived in versions/v2-wall-source.zip.",
+    "WebGL planes: one canvas per section over its photo area (a single fixed full-page canvas fails the covered check). Desktop with a fine pointer only; phones see the still photos.",
+    "User rule (Dec 2026): no underlines anywhere (no accent underlines under heading words, no hover underlines on links)."
+  ]
+}

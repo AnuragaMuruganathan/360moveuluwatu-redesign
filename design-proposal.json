@@ -1,0 +1,13 @@
+{
+  "site": "360moveuluwatu",
+  "industry": "gym-fitness",
+  "style": { "primary": "#44 Swiss Neo-Minimalism (dark, hairline tiles)", "supporting": ["#11 Dark Luxury (ink and sand only)"], "layout": ["#65 Immersive Full-Screen"], "interaction": ["#18 Cinematic Scrollytelling (no pinning)", "#76 WebGL / Shader (photo planes that bend with scroll speed, still-image fallback)", "#59 Kinetic Typography (scroll-lit statements, mask-rise headings)"] },
+  "fonts": ["Lexend"],
+  "palette": ["#0e0d0c", "#dbd2c9"],
+  "hero": "the 360 signet switches on like a lamp with a neon flicker and sand bloom, warm dust drifting through its light over a dim greyscale photo; big light headline bottom-left, sub line and pill buttons bottom-right, thin scroll cue",
+  "sections": ["lit-signet hero", "community statement that lights word by word + bending photo planes + rotating member quote + facilities", "team portraits as bending planes", "large type class index with curtain photo swap", "timetable", "tabbed price list with photo", "hot pilates split", "partner recovery", "why statement + four planes", "contact form + map", "giant email footer"],
+  "motifs": ["night-sky dust with one warm stage light that travels down the page", "WebGL photo planes that bend with scroll speed and unfold on entry", "words that light up with the scroll", "sand dot marking the active menu item", "pill buttons and dark caption pills"],
+  "components": ["HeroLamp", "HeroDust", "Planes", "Scrub", "ReviewRotator", "ClassIndex", "Timetable", "PriceTabs", "SmoothScroll"],
+  "header": "solid near-black bar, logo left, centred menu with a glowing sand dot on the active item, pill CTA",
+  "footer": "the email address as a giant light headline, then a slim row of logo, links, phone and socials"
+}
