@@ -49,3 +49,6 @@ next-env.d.ts
 /fonts-src/
 /audit/
 /versions/
+
+.vercel
+.env*
